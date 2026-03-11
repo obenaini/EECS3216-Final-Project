@@ -1,0 +1,71 @@
+# Reading pref.tcl
+# do Project_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Copying C:/intelFPGA_lite/20.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/anano/Documents/Documentos\ Uni/Project {C:/Users/anano/Documents/Documentos Uni/Project/DE10_LITE_Golden_Top.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:22:00 on Apr 23,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/anano/Documents/Documentos Uni/Project" C:/Users/anano/Documents/Documentos Uni/Project/DE10_LITE_Golden_Top.v 
+# -- Compiling module DE10_LITE_Golden_Top
+# 
+# Top level modules:
+# 	DE10_LITE_Golden_Top
+# End time: 23:22:00 on Apr 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/anano/Documents/Documentos\ Uni/Project {C:/Users/anano/Documents/Documentos Uni/Project/Project.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:22:00 on Apr 23,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/anano/Documents/Documentos Uni/Project" C:/Users/anano/Documents/Documentos Uni/Project/Project.sv 
+# -- Compiling module Project
+# 
+# Top level modules:
+# 	Project
+# End time: 23:22:00 on Apr 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+vlog -reportprogress 300 -work work {C:/Users/anano/Documents/Documentos Uni/Project/Project.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:22:09 on Apr 23,2025
+# vlog -reportprogress 300 -work work C:/Users/anano/Documents/Documentos Uni/Project/Project.sv 
+# -- Compiling module Project
+# 
+# Top level modules:
+# 	Project
+# End time: 23:22:09 on Apr 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work {C:/Users/anano/Documents/Documentos Uni/Project/Project_tb.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:22:09 on Apr 23,2025
+# vlog -reportprogress 300 -work work C:/Users/anano/Documents/Documentos Uni/Project/Project_tb.sv 
+# -- Compiling module Project_tb
+# 
+# Top level modules:
+# 	Project_tb
+# End time: 23:22:09 on Apr 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim rtl_work.Project_tb
+# vsim rtl_work.Project_tb 
+# Start time: 23:22:14 on Apr 23,2025
+# Loading sv_std.std
+# Loading rtl_work.Project_tb
+# Loading rtl_work.Project
+add wave sim:/Project_tb/*
+run
+# ** Note: $finish    : C:/Users/anano/Documents/Documentos Uni/Project/Project_tb.sv(37)
+#    Time: 80 ns  Iteration: 0  Instance: /Project_tb
+# 1
+# Break in Module Project_tb at C:/Users/anano/Documents/Documentos Uni/Project/Project_tb.sv line 37
+# WARNING: No extended dataflow license exists
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# End time: 23:32:23 on Apr 23,2025, Elapsed time: 0:10:09
+# Errors: 0, Warnings: 0

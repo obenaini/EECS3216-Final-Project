@@ -1,0 +1,7 @@
+
+State Machine - |DE10_LITE_Golden_Top|Project:connection|uart_state
+Name uart_state.STOP uart_state.DATA uart_state.START uart_state.IDLE 
+uart_state.IDLE 0 0 0 0 
+uart_state.START 0 0 1 1 
+uart_state.DATA 0 1 0 1 
+uart_state.STOP 1 0 0 1 

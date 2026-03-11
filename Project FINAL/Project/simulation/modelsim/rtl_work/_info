@@ -1,0 +1,88 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/anano/Documents/Documentos Uni/Project/simulation/modelsim
+vDE10_LITE_Golden_Top
+!s110 1745464920
+!i10b 1
+!s100 >70Xl7WBGM[1`Aa9Vi0`F1
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IC8n:`nViV7K[k1]O^^=^g2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1745463855
+8C:/Users/anano/Documents/Documentos Uni/Project/DE10_LITE_Golden_Top.v
+FC:/Users/anano/Documents/Documentos Uni/Project/DE10_LITE_Golden_Top.v
+!i122 0
+L0 29 124
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1745464920.000000
+!s107 C:/Users/anano/Documents/Documentos Uni/Project/DE10_LITE_Golden_Top.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/anano/Documents/Documentos Uni/Project|C:/Users/anano/Documents/Documentos Uni/Project/DE10_LITE_Golden_Top.v|
+!i113 1
+o-vlog01compat -work work
+!s92 -vlog01compat -work work {+incdir+C:/Users/anano/Documents/Documentos Uni/Project}
+Z4 tCvgOpt 0
+n@d@e10_@l@i@t@e_@golden_@top
+vProject
+Z5 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z6 !s110 1745464929
+!i10b 1
+!s100 l>ffhYbmGokoBBl[kS?TF0
+R1
+IWh5`jc:T`m7i<V[F>`?GS3
+R2
+S1
+R0
+w1745464302
+8C:/Users/anano/Documents/Documentos Uni/Project/Project.sv
+FC:/Users/anano/Documents/Documentos Uni/Project/Project.sv
+!i122 2
+L0 1 76
+R3
+r1
+!s85 0
+31
+Z7 !s108 1745464929.000000
+!s107 C:/Users/anano/Documents/Documentos Uni/Project/Project.sv|
+!s90 -reportprogress|300|-work|work|C:/Users/anano/Documents/Documentos Uni/Project/Project.sv|
+!i113 1
+Z8 o-work work
+R4
+n@project
+vProject_tb
+R5
+R6
+!i10b 1
+!s100 =01NadI><;GLhS9GD:o>81
+R1
+Il;4YfQ[IMz]12G0e`@gEV0
+R2
+S1
+R0
+w1745464880
+8C:/Users/anano/Documents/Documentos Uni/Project/Project_tb.sv
+FC:/Users/anano/Documents/Documentos Uni/Project/Project_tb.sv
+!i122 3
+L0 3 40
+R3
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/anano/Documents/Documentos Uni/Project/Project_tb.sv|
+!s90 -reportprogress|300|-work|work|C:/Users/anano/Documents/Documentos Uni/Project/Project_tb.sv|
+!i113 1
+R8
+R4
+n@project_tb
